@@ -1,18 +1,18 @@
 {
   "schema": "jiuyi.app_update.v1",
-  "latest": "1.1.7",
-  "released_at": "2026-10-20T00:20:00Z",
+  "latest": "1.1.8",
+  "released_at": "2026-12-15T11:30:00Z",
   "force_below": "0.0.0",
   "force_versions": [],
-  "notes": "1.1.7：修复 Windows 打包版局域网扫码连不上（默认重新监听 0.0.0.0）；消除打开小说/回首页时闪现黑色终端窗口（Tailscale/nvidia-smi 静默调用）。",
+  "notes": "1.1.8：新增整机数据加密导出/导入（换电脑同步作品与 API Key）；首页书架体验与默认主题调整。",
   "downloads": {
     "macos": {
-      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-macos-v1.1.7/JiuyiAI-Engine-macos-v1.1.7.zip",
-      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-macos-v1.1.7/JiuyiAI-Engine-macos-v1.1.7.zip"
+      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-macos-v1.1.8/JiuyiAI-Engine-macos-v1.1.8.zip",
+      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-macos-v1.1.8/JiuyiAI-Engine-macos-v1.1.8.zip"
     },
     "windows": {
-      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-windows-v1.1.7/JiuyiAI-Engine-windows-Setup-v1.1.7.exe",
-      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-windows-v1.1.7/JiuyiAI-Engine-windows-Setup-v1.1.7.exe"
+      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-windows-v1.1.8/JiuyiAI-Engine-windows-Setup-v1.1.8.exe",
+      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-windows-v1.1.8/JiuyiAI-Engine-windows-Setup-v1.1.8.exe"
     }
   }
 }
