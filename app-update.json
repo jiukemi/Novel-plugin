@@ -1,18 +1,18 @@
 {
   "schema": "jiuyi.app_update.v1",
-  "latest": "1.1.8",
-  "released_at": "2026-12-15T11:30:00Z",
+  "latest": "1.1.9",
+  "released_at": "2026-12-16T12:50:00Z",
   "force_below": "0.0.0",
   "force_versions": [],
-  "notes": "1.1.8：新增整机数据加密导出/导入（换电脑同步作品与 API Key）；首页书架体验与默认主题调整。",
+  "notes": "1.1.9：修复数据同步弹框只显示一半；导出改为保存到「下载」文件夹并显示完整路径，可一键打开所在位置（桌面端不再依赖浏览器下载）。",
   "downloads": {
     "macos": {
-      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-macos-v1.1.8/JiuyiAI-Engine-macos-v1.1.8.zip",
-      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-macos-v1.1.8/JiuyiAI-Engine-macos-v1.1.8.zip"
+      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-macos-v1.1.9/JiuyiAI-Engine-macos-v1.1.9.zip",
+      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-macos-v1.1.9/JiuyiAI-Engine-macos-v1.1.9.zip"
     },
     "windows": {
-      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-windows-v1.1.8/JiuyiAI-Engine-windows-Setup-v1.1.8.exe",
-      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-windows-v1.1.8/JiuyiAI-Engine-windows-Setup-v1.1.8.exe"
+      "github": "https://github.com/jiukemi/Novel-plugin/releases/download/app-windows-v1.1.9/JiuyiAI-Engine-windows-Setup-v1.1.9.exe",
+      "gitee": "https://gitee.com/webhwh/novel-plugin/releases/download/app-windows-v1.1.9/JiuyiAI-Engine-windows-Setup-v1.1.9.exe"
     }
   }
 }
